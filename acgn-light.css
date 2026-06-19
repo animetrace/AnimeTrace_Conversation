@@ -1,0 +1,89 @@
+/* ============================================================
+   AnimeTrace — giscus カスタムテーマ（ACGN / ライト）
+   giscus 公式 light テーマをベースに、サイトのトークンで上書き。
+   ============================================================ */
+@import url("https://giscus.app/themes/light.css");
+
+main {
+  /* キャンバス・面 */
+  --color-canvas-default: #fffefb;
+  --color-canvas-overlay: #fffefb;
+  --color-canvas-inset: #faf8f2;
+  --color-canvas-subtle: #faf8f2;
+
+  /* 罫線 */
+  --color-border-default: #e8e3d8;
+  --color-border-muted: #efeae0;
+  --color-neutral-muted: rgba(141, 136, 125, 0.14);
+
+  /* 文字 */
+  --color-fg-default: #2e2c28;
+  --color-fg-muted: #5f5b53;
+  --color-fg-subtle: #8d887d;
+
+  /* アクセント（朱色） */
+  --color-accent-fg: #c0543c;
+  --color-accent-emphasis: #d9684f;
+  --color-accent-muted: #eed7cb;
+  --color-accent-subtle: #f8ece5;
+
+  --color-success-fg: #2f9e6f;
+  --color-danger-fg: #d75b4c;
+
+  /* ボタン（通常） */
+  --color-btn-text: #2e2c28;
+  --color-btn-bg: #fffefb;
+  --color-btn-border: #e8e3d8;
+  --color-btn-shadow: 0 1px 0 rgba(46, 44, 40, 0.03);
+  --color-btn-hover-bg: #f8ece5;
+  --color-btn-hover-border: #eed7cb;
+  --color-btn-active-bg: #f4e2d8;
+  --color-btn-active-border: #eed7cb;
+
+  /* ボタン（プライマリ＝朱色） */
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #d9684f;
+  --color-btn-primary-border: #d9684f;
+  --color-btn-primary-hover-bg: #c0543c;
+  --color-btn-primary-hover-border: #c0543c;
+  --color-btn-primary-selected-bg: #c0543c;
+  --color-btn-primary-disabled-text: rgba(255, 255, 255, 0.85);
+  --color-btn-primary-disabled-bg: #ecb3a6;
+
+  /* リアクション・タブ */
+  --color-social-reaction-bg-hover: #f8ece5;
+  --color-social-reaction-bg-reacted-hover: #f4e2d8;
+  --color-primer-border-active: #d9684f;
+
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+}
+
+/* ---- ACGN 風のやわらかさ（角丸・余白） ---- */
+.gsc-comment-box {
+  border-radius: 14px;
+  border-color: var(--color-border-default);
+  background: var(--color-canvas-default);
+}
+.gsc-comment-box-textarea {
+  border-radius: 10px;
+}
+.gsc-comment > .gsc-comment-content,
+.gsc-comment-content,
+.gsc-reply > .gsc-comment-content {
+  border-radius: 14px;
+}
+.gsc-comment-author-avatar,
+img.gsc-comment-author-avatar {
+  border-radius: 50% !important;
+}
+.btn,
+.btn-primary {
+  border-radius: 999px !important;
+  font-weight: 600;
+}
+.gsc-reactions-count,
+.gsc-social-reaction-summary-item {
+  border-radius: 999px;
+}
